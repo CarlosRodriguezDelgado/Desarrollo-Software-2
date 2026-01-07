@@ -27,5 +27,6 @@ public class FoodProduct extends Product {
         return super.toString() +
                 ", FoodProduct{expirationDate='" + expirationDate +
                 "', organic=" + organic + "}";
+                
     }
 }
